@@ -1,0 +1,152 @@
+[
+  {
+    "id": 5021,
+    "sender_city": "Москва",
+    "receiver_city": "Казань",
+    "pickup": { "lat": 55.7512, "lng": 37.6184 },
+    "delivery": { "lat": 55.7887, "lng": 49.1221 },
+    "status": "Новый",
+    "date": "2025-04-11",
+    "weight": 15
+  },
+  {
+    "id": 5022,
+    "sender_city": "Санкт-Петербург",
+    "receiver_city": "Москва",
+    "pickup": { "lat": 59.9343, "lng": 30.3351 },
+    "delivery": { "lat": 55.7558, "lng": 37.6173 },
+    "status": "В пути",
+    "date": "2025-04-12",
+    "weight": 50
+  },
+  {
+    "id": 5023,
+    "sender_city": "Екатеринбург",
+    "receiver_city": "Новосибирск",
+    "pickup": { "lat": 56.8389, "lng": 60.6057 },
+    "delivery": { "lat": 55.0084, "lng": 82.9357 },
+    "status": "Доставлен",
+    "date": "2025-04-10",
+    "weight": 120
+  },
+  {
+    "id": 5024,
+    "sender_city": "Казань",
+    "receiver_city": "Санкт-Петербург",
+    "pickup": { "lat": 55.7887, "lng": 49.1221 },
+    "delivery": { "lat": 59.9343, "lng": 30.3351 },
+    "status": "Новый",
+    "date": "2025-04-13",
+    "weight": 75
+  },
+  {
+    "id": 5025,
+    "sender_city": "Новосибирск",
+    "receiver_city": "Екатеринбург",
+    "pickup": { "lat": 55.0084, "lng": 82.9357 },
+    "delivery": { "lat": 56.8389, "lng": 60.6057 },
+    "status": "В пути",
+    "date": "2025-04-09",
+    "weight": 90
+  },
+  {
+    "id": 5026,
+    "sender_city": "Краснодар",
+    "receiver_city": "Москва",
+    "pickup": { "lat": 45.0355, "lng": 38.975 },
+    "delivery": { "lat": 55.7558, "lng": 37.6173 },
+    "status": "Новый",
+    "date": "2025-04-14",
+    "weight": 25
+  },
+  {
+    "id": 5027,
+    "sender_city": "Сочи",
+    "receiver_city": "Санкт-Петербург",
+    "pickup": { "lat": 43.5855, "lng": 39.7231 },
+    "delivery": { "lat": 59.9343, "lng": 30.3351 },
+    "status": "В пути",
+    "date": "2025-04-08",
+    "weight": 60
+  },
+  {
+    "id": 5028,
+    "sender_city": "Владивосток",
+    "receiver_city": "Новосибирск",
+    "pickup": { "lat": 43.1155, "lng": 131.8855 },
+    "delivery": { "lat": 55.0084, "lng": 82.9357 },
+    "status": "Доставлен",
+    "date": "2025-04-05",
+    "weight": 180
+  },
+  {
+    "id": 5029,
+    "sender_city": "Омск",
+    "receiver_city": "Казань",
+    "pickup": { "lat": 54.9885, "lng": 73.3242 },
+    "delivery": { "lat": 55.7887, "lng": 49.1221 },
+    "status": "Новый",
+    "date": "2025-04-15",
+    "weight": 40
+  },
+  {
+    "id": 5030,
+    "sender_city": "Ростов-на-Дону",
+    "receiver_city": "Екатеринбург",
+    "pickup": { "lat": 47.2225, "lng": 39.7187 },
+    "delivery": { "lat": 56.8389, "lng": 60.6057 },
+    "status": "В пути",
+    "date": "2025-04-07",
+    "weight": 110
+  },
+  {
+    "id": 5031,
+    "sender_city": "Уфа",
+    "receiver_city": "Краснодар",
+    "pickup": { "lat": 54.7351, "lng": 55.9587 },
+    "delivery": { "lat": 45.0355, "lng": 38.975 },
+    "status": "Доставлен",
+    "date": "2025-04-06",
+    "weight": 35
+  },
+  {
+    "id": 5032,
+    "sender_city": "Красноярск",
+    "receiver_city": "Москва",
+    "pickup": { "lat": 56.0153, "lng": 92.8932 },
+    "delivery": { "lat": 55.7558, "lng": 37.6173 },
+    "status": "Новый",
+    "date": "2025-04-16",
+    "weight": 85
+  },
+  {
+    "id": 5033,
+    "sender_city": "Воронеж",
+    "receiver_city": "Санкт-Петербург",
+    "pickup": { "lat": 51.6608, "lng": 39.2003 },
+    "delivery": { "lat": 59.9343, "lng": 30.3351 },
+    "status": "В пути",
+    "date": "2025-04-11",
+    "weight": 70
+  },
+  {
+    "id": 5034,
+    "sender_city": "Пермь",
+    "receiver_city": "Новосибирск",
+    "pickup": { "lat": 58.0105, "lng": 56.2502 },
+    "delivery": { "lat": 55.0084, "lng": 82.9357 },
+    "status": "Доставлен",
+    "date": "2025-04-04",
+    "weight": 150
+  },
+  {
+    "id": 5035,
+    "sender_city": "Волгоград",
+    "receiver_city": "Екатеринбург",
+    "pickup": { "lat": 48.7194, "lng": 44.5018 },
+    "delivery": { "lat": 56.8389, "lng": 60.6057 },
+    "status": "Новый",
+    "date": "2025-04-17",
+    "weight": 95
+  }
+]
