@@ -1,42 +1,67 @@
 # logistics-dashboard
 
-This template should help get you started developing with Vue 3 in Vite.
+Интерактивная панель управления логистикой для отслеживания заказов и маршрутов доставки. Приложение позволяет просматривать заказы в таблице, фильтровать их и визуализировать маршруты на интерактивной карте.
 
-## Recommended IDE Setup
+**[🚀 Попробовать демо](https://rococo-gecko-580e2d.netlify.app/)**
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Технологический стек
 
-## Recommended Browser Setup
+- **Vue 3** - progressive framework
+- **TypeScript** - type safety
+- **Vite** - lightning fast build tool
+- **Pinia** - state management
+- **Tailwind CSS** - utility-first CSS
+- **MapLibre GL** - интерактивные карты
+- **Axios** - HTTP client
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Рекомендуемая IDE
 
-## Type Support for `.vue` Imports in TS
+[VS Code](https://code.visualstudio.com/) + расширение [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (отключите Vetur).
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## Рекомендуемые браузеры
 
-## Customize configuration
+- **Chromium-based** (Chrome, Edge, Brave, Opera)
+- **Firefox**
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Для лучшего опыта установите [Vue.js devtools](https://devtools.vuejs.org/)
 
-## Project Setup
+## Быстрый старт
+
+### Установка
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+Приложение откроется на http://localhost:5173
 
-```sh
-npm run build
+## Архитектура проекта
+
+Проект использует Feature-Sliced Design (FSD):
+
 ```
+src/
+├── app/              # Инициализация приложения, провайдеры
+├── entities/         # Бизнес-сущности (заказы, API клиент)
+├── features/         # Фичи и функциональные модули
+│   ├── orders/       # Работа с заказами
+│   └── map/          # Интерактивная карта и маршруты
+├── pages/            # Корневые страницы приложения
+├── shared/           # Общие утилиты, типы, конфиги
+│   ├── api/          # API клиент и mock данные
+│   ├── data/         # Статические данные
+│   ├── lib/          # Общие функции и helpers
+│   └── types/        # TypeScript типы
+└── widgets/          # Переиспользуемые UI компоненты
+```
+
+## Как работает построение маршрута
+
+Процесс
+
+- Выбор заказов - пользователь выбирает 2 заказа в таблице
+- Запрос к OSRM - приложение отправляет координаты точек в Open Source Routing Machine API
+- Получение маршрута - OSRM возвращает геометрию маршрута (GeoJSON)
+- Визуализация - маршрут отображается на карте как линия между выбранными заказами
+- Маркеры - на карте отображаются маркеры для каждого выбранного заказа
